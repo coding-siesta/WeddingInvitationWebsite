@@ -95,7 +95,7 @@ export const wedding = {
           },
           {
             heading: "Cord",
-            names: ["Concepcion V. Novencio", "John Karl E. Martinez"],
+            names: ["Encarnacion V. Novencio", "John Karl E. Martinez"],
           },
         ],
       },
