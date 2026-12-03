@@ -108,6 +108,7 @@ export const wedding = {
               "Claude Alsheen F. Mendoza",
               "Sherwin Alvis",
               "Russell Tagnipes",
+              "Erwin Blanco",
 
             ],
           },
